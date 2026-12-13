@@ -1,0 +1,31 @@
+{
+  "title": "Binary Linear [105, 93, 3]_2 Covering Code of Radius 2 (l_2(12, 2) = s_2(11, 1) <= 105)",
+  "upload_type": "software",
+  "description": "Explicit 12 x 105 binary parity-check matrix for a locally optimal [105, 93, 3]_2 linear covering code of covering radius 2 (a minimal 1-saturating 105-set in PG(11, 2)) with order-5 linear symmetry and 4-spread-block decomposition, improving the 1994 upper bound l_2(12, 2) <= 107 by 2 columns.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "covering codes",
+    "binary linear codes",
+    "length function",
+    "saturating sets",
+    "projective geometry",
+    "PG(11",
+    "2)",
+    "coding theory"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-linear-covering-code-r12/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Binary Linear [105, 93, 3]_2 Covering Code of Radius 2 (l_2(12, 2) = s_2(11, 1) <= 105)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/record-binary-linear-covering-code-r12"
+doi: "10.5281/zenodo.25143376"
